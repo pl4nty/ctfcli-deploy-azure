@@ -1,2 +1,2 @@
-azure-identity==1.27.0
+azure-identity==1.27.1
 azure-mgmt-appcontainers==5.1.0
